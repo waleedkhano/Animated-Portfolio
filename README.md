@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ✨ Animated Developer Portfolio
 
-## Getting Started
+A beautifully designed and animated personal portfolio built with **Next.js**, showcasing modern UI/UX practices, smooth animations, and responsive design. This project is ideal for developers looking to present their skills, projects, and experience in an engaging way.
 
-First, run the development server:
+### 🔗 Live Demo
+Check it out here 👉 [Animated Portfolio](https://intern-demo-fz7q.vercel.app/)
+
+---
+
+
+## 🚀 Features
+
+- ⚡ Built with **Next.js** for optimized performance
+- 🎨 Modern and clean UI with smooth animations
+- 📱 Fully **responsive design** across devices
+- 🧠 Sections for About, Projects, Skills, Contact
+- 🌐 Hosted on **Vercel** for blazing-fast deployment
+
+---
+
+## 🧰 Tech Stack
+
+- **Next.js** (React framework)
+- **Tailwind CSS** for styling
+- **Framer Motion** for animations
+- **React Icons**
+- **Vercel** for deployment
+
+---
+
+## 🗂️ Folder Structure
+├── components/ # Reusable components
+├── pages/ # Next.js pages (home, contact, etc.)
+├── public/ # Static assets
+├── styles/ # Global styles
+├── utils/ # Utility files (if any)
+├── .eslintrc.json # Linting config
+├── tailwind.config.js # Tailwind CSS config
+└── next.config.js # Next.js config
+
+## 📦 Getting Started
+
+To run the project locally:
 
 ```bash
+# Clone the repository
+git clone https://github.com/waleedkhano/Animated-Portfolio.git
+cd Animated-Portfolio
+
+# Install dependencies
+npm install
+
+# Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+# Visit http://localhost:3000 in your browser
